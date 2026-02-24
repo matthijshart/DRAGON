@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Rendi — Box 3 zonder gedoe</title>
+  <meta name="description" content="Box 3 zonder gedoe. Ontworpen om box 3 invoer doenbaar te maken." />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Mobile top bar -->
+  <div class="topMini" aria-label="Bovenbalk">
+    <div class="left">
+      <span class="mark" aria-hidden="true" style="width:30px;height:30px;border-radius:12px;">R</span>
+      <div style="line-height:1.1;">
+        <div style="font-weight:900; letter-spacing:-.02em;">Rendi</div>
+        <div style="font-size:12px; color:rgba(20,17,15,.62); margin-top:2px;">Beveiligd</div>
+      </div>
+    </div>
+    <span class="pill"><span class="dot" aria-hidden="true"></span> Versleuteld</span>
+  </div>
+
+  <div class="shell">
+    <aside class="sidebar" aria-label="Zijbalk">
+      <a class="brand" href="index.html">
+        <span class="mark" aria-hidden="true">R</span>
+        <span>
+          <strong>Rendi</strong>
+          <span>Box 3, rustig geregeld</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Menu">
+        <a href="dashboard.html"><span class="ico" aria-hidden="true">▦</span> Dashboard</a>
+        <a href="dashboard.html"><span class="ico" aria-hidden="true">⬆︎</span> Uploads</a>
+        <a href="dashboard.html"><span class="ico" aria-hidden="true">⟲</span> Berekening</a>
+        <a href="dashboard.html"><span class="ico" aria-hidden="true">⎘</span> Export</a>
+        <a href="#security"><span class="ico" aria-hidden="true">🛡</span> Beveiliging</a>
+      </nav>
+
+      <div class="smallNote" id="security">
+        <strong style="display:block; margin-bottom:6px; color:rgba(20,17,15,.72);">Beveiligde data</strong>
+        Versleuteling • 2FA • EU‑opslag • audit‑trail
+      </div>
+    </aside>
+
+    <main class="main" aria-label="Hoofdinhoud">
+      <div class="wrap">
+        <span class="heroChip" aria-label="Status">
+          <span style="color:var(--accent);"><svg class="star" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <path fill="currentColor" d="M12 1.8l1.2 5.3 4.6-2.9-2.9 4.6 5.3 1.2-5.3 1.2 2.9 4.6-4.6-2.9L12 22.2l-1.2-5.3-4.6 2.9 2.9-4.6L3.8 13l5.3-1.2-2.9-4.6 4.6 2.9L12 1.8z"/>
+</svg></span>
+          Beveiligde demo
+        </span>
+
+        <h1 class="h1">Box 3 zonder gedoe.</h1>
+        <p class="sub">Ontworpen om box 3 invoer “doenbaar” te maken.</p>
+
+        <div class="actions" aria-label="Acties">
+          <a class="btn btnPrimary" href="dashboard.html" aria-label="Open dashboard">
+            Open dashboard <span aria-hidden="true">→</span>
+          </a>
+          <a class="btn btnGhost" href="#preview" aria-label="Bekijk preview">
+            Bekijk preview
+          </a>
+        </div>
+
+        <div class="trust" aria-label="Beveiliging badges">
+          <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<path fill="currentColor" d="M17 9h-1V7a4 4 0 10-8 0v2H7a2 2 0 00-2 2v8a2 2 0 002 2h10a2 2 0 002-2v-8a2 2 0 00-2-2zm-7-2a2 2 0 114 0v2h-4V7zm7 12H7v-8h10v8z"/>
+</svg> Encryptie</span>
+          <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<path fill="currentColor" d="M7.5 14A5.5 5.5 0 1112.9 8.5L21 8v3h-2v2h-2v2h-3.1A5.5 5.5 0 017.5 14zm0-2A3.5 3.5 0 1011 8.5 3.5 3.5 0 007.5 12z"/>
+</svg> 2FA</span>
+          <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<path fill="currentColor" d="M12 2C7.6 2 4 3.8 4 6v12c0 2.2 3.6 4 8 4s8-1.8 8-4V6c0-2.2-3.6-4-8-4zm0 2c3.7 0 6 .9 6 2s-2.3 2-6 2-6-.9-6-2 2.3-2 6-2zm0 16c-3.7 0-6-.9-6-2v-2.1c1.6 1 4 1.6 6 1.6s4.4-.6 6-1.6V18c0 1.1-2.3 2-6 2zm0-6c-3.7 0-6-.9-6-2V9.9c1.6 1 4 1.6 6 1.6s4.4-.6 6-1.6V12c0 1.1-2.3 2-6 2z"/>
+</svg> Audit</span>
+          <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<path fill="currentColor" d="M12 2l8 4v6c0 5-3.4 9.4-8 10-4.6-.6-8-5-8-10V6l8-4zm0 2.3L6 7v5c0 4 2.6 7.5 6 8 3.4-.5 6-4 6-8V7l-6-2.7z"/>
+</svg> AVG</span>
+        </div>
+
+        <div class="footer">
+          Geen ruis. Alleen de kern: upload → controle → export.
+        </div>
+      </div>
+    </main>
+
+    <section class="previewCol" id="preview" aria-label="Preview">
+      <div class="imac" aria-label="iMac preview">
+        <div class="imacFrame">
+          <div class="imacScreen" aria-label="Dashboard in scherm">
+            <iframe src="dashboard.html" title="Dashboard preview"></iframe>
+          </div>
+          <div class="imacChin" aria-hidden="true"></div>
+        </div>
+        <div class="imacStand" aria-hidden="true"></div>
+        <div class="imacFoot" aria-hidden="true"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
